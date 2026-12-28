@@ -29,5 +29,8 @@ If IBus takes Super + . for its own emoji panel, change the IBus shortcut in `ib
 
 Terminals get Ctrl+Shift+V. VS Code, Zed and JetBrains IDEs get Shift+Insert, which works in both the editor and the built-in terminal. Other apps with a built-in terminal get Ctrl+V, which that terminal may ignore.
 
-## 🧑🏻‍⚖️ LICENSE
+## 🧑🏻‍⚖️ License
 `symtix` uses the GNU General Public License version 3. For more information, take a look at the LICENSE file.
+
+## 📜 Credit
+Huge thanks to @Paillat-dev and [their repo](https://github.com/Paillat-dev/discord-emojis) regarding Discord emojis.
