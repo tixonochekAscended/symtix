@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+config.json
+emojis.json
+emojis.json.*
+skin_tones.json
+usage.json
+usage.json.*
+.*.json.*
+
+.claude/
+.vscode/
+.idea/
+.zed/
