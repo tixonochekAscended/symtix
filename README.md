@@ -28,3 +28,6 @@ If IBus takes Super + . for its own emoji panel, change the IBus shortcut in `ib
 `generate.py` creates `emojis.json` and `config.json`. In `emojis.json`, add any string as a symbol, or add names to an existing one, for example `"¯\\_(ツ)_/¯": ["shrug", "idk"]`; rerunning `generate.py` keeps your changes. In `config.json` you can set `skin_tone` (`default`, `light`, `medium-light`, `medium`, `medium-dark`, `dark`), `emoji_font`, `emoji_size`, `text_font` and `text_size`.
 
 Terminals get Ctrl+Shift+V. VS Code, Zed and JetBrains IDEs get Shift+Insert, which works in both the editor and the built-in terminal. Other apps with a built-in terminal get Ctrl+V, which that terminal may ignore.
+
+## 🧑🏻‍⚖️ LICENSE
+`symtix` uses the GNU General Public License version 3. For more information, take a look at the LICENSE file.
