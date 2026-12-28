@@ -4,7 +4,7 @@ This repository contains the code of an emoji/symbol picker I made for myself. P
 
 ## 🤖 AI overview
 
-A small emoji and symbol picker for Linux (X11, GTK 3). Press a shortcut, type to search (typos are fine), press Enter, and the symbol is pasted into the window you came from and left on the clipboard. Arrows move, Esc closes, and your most used symbols sit in the top row.
+A small emoji and symbol picker for Linux (X11, GTK 3). Press a shortcut, type to search (typos are fine), press Enter, and the symbol is pasted into the window you came from and left on the clipboard. Arrows move, Esc or clicking elsewhere closes, and your most used symbols sit in the top row.
 
 Install on Debian, Ubuntu or Mint:
 

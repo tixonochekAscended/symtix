@@ -14,6 +14,7 @@ from .widget import EmojiGrid  # noqa: E402
 APP_ID = "io.github.symtix.Picker"
 WIDTH, HEIGHT = 420, 380
 GRID_WIDTH = WIDTH - 10
+FOCUS_CHECK_MS = 100
 ARROW_KEYS = {
     Gdk.KEY_Left: "left", Gdk.KEY_Right: "right", Gdk.KEY_Up: "up",
     Gdk.KEY_Down: "down", Gdk.KEY_Page_Up: "pageup", Gdk.KEY_Page_Down: "pagedown",
@@ -86,6 +87,7 @@ class Picker(Gtk.Application):
         window.set_keep_above(True)
         window.set_skip_taskbar_hint(True)
         window.connect("key-press-event", self._on_key)
+        window.connect("notify::is-active", self._on_focus_change)
 
         self.entry = Gtk.SearchEntry(margin=4)
         self.entry.connect("changed", lambda *_: self._refresh())
@@ -121,6 +123,15 @@ class Picker(Gtk.Application):
         gdk_window.set_events(gdk_window.get_events() | Gdk.EventMask.PROPERTY_CHANGE_MASK)
         self.window.present_with_time(GdkX11.x11_get_server_time(gdk_window))
         self.entry.grab_focus_without_selecting()
+
+    def _on_focus_change(self, window, _property):
+        if not window.is_active():
+            GLib.timeout_add(FOCUS_CHECK_MS, self._close_if_unfocused)
+
+    def _close_if_unfocused(self):
+        if not self.window.is_active():
+            self.quit()
+        return False
 
     def _build_index(self):
         if self.index is None:
